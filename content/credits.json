@@ -1,0 +1,366 @@
+{
+  "hero": {
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+    "title": "Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg"
+  },
+  "map": {
+    "author": "本教材用に作図",
+    "license": "平安京の区画などを参照し、縮尺・道路・川筋を簡略化した独自の模式図",
+    "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi03.html",
+    "label": "参考・京都市歴史資料館「条坊制」"
+  },
+  "kiyomizu": {
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg",
+    "title": "Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg"
+  },
+  "gold": {
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day,_Kyoto,_Japan.jpg",
+    "title": "Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day,_Kyoto,_Japan.jpg"
+  },
+  "silver": {
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ginkaku-ji_Temple,_Kyoto,_20240820_1050_4995.jpg",
+    "title": "Ginkaku-ji_Temple,_Kyoto,_20240820_1050_4995.jpg"
+  },
+  "phoenix": {
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg",
+    "title": "Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg"
+  },
+  "torii": {
+    "author": "Jason Zhang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_senbon-torii,_August_2019.jpg",
+    "title": "Fushimi_Inari-taisha_senbon-torii,_August_2019.jpg"
+  },
+  "station": {
+    "author": "Carla Abanes from Malolos City, Philippines",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kyoto_Station_exterior_2018-03-11.jpeg",
+    "title": "Kyoto_Station_exterior_2018-03-11.jpeg"
+  },
+  "old": {
+    "author": "National Museum of Science and Technology",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:H%C5%8Dkan-ji_Yasaka_Pagoda,_Kyoto_(%E6%B3%95%E8%A6%B3%E5%AF%BA_%E5%85%AB%E5%9D%82%E3%81%AE%E5%A1%94,_%E4%BA%AC%E9%83%BD),_circa_1900.jpg",
+    "title": "Hōkan-ji_Yasaka_Pagoda,_Kyoto_(法観寺_八坂の塔,_京都),_circa_1900.jpg"
+  },
+  "nijo": {
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ninomaru_Palace,_November_2016.jpg",
+    "title": "Ninomaru_Palace,_November_2016.jpg"
+  },
+  "tenryu": {
+    "author": "Don Ramey Logan",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sogenchi_Garden_Tenryu-ji_temple_Kyoto_Japan_Don_Ramey_Logan.jpg",
+    "title": "Sogenchi Garden Tenryu-ji temple Kyoto Japan Don Ramey Logan.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "ryoan": {
+    "author": "Choi2451",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rock_garden_in_Ryoanji,_Kyoto_on_June_19th,_2016.jpg",
+    "title": "Rock_garden_in_Ryoanji,_Kyoto_on_June_19th,_2016.jpg"
+  },
+  "nishiki": {
+    "author": "Kazutaka NAKANO",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_Kazutaka_NAKANO_in_Kyoto.jpg",
+    "title": "Nishiki_Ichiba_by_Kazutaka_NAKANO_in_Kyoto.jpg"
+  },
+  "saba-road-kumagawa": {
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Kumakawa-juku_Nakancho_and_Nakajo_Bridge_2020-05_ac.jpg",
+    "title": "Kumakawa-juku Nakancho and Nakajo Bridge 2020-05 ac.jpg"
+  },
+  "nishiki-fish-stall": {
+    "author": "ellievanhoutte",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Display_at_a_fishmonger_by_ellievanhoutte_in_Nishiki-ichiba.jpg",
+    "title": "Display at a fishmonger by ellievanhoutte in Nishiki-ichiba.jpg"
+  },
+  "kyoto-sabazushi": {
+    "author": "Kykk wiki",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Sabazushi_Izuju.jpg",
+    "title": "Sabazushi Izuju.jpg"
+  },
+  "gion": {
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Wooden_and_bamboo_facades_of_dwellings_with_sudare_in_a_cobbled_street_of_Gion,_perspective_effect_with_vanishing_point,_Kyoto,_Japan.jpg",
+    "title": "Wooden_and_bamboo_facades_of_dwellings_with_sudare_in_a_cobbled_street_of_Gion,_perspective_effect_with_vanishing_point,_Kyoto,_Japan.jpg"
+  },
+  "bamboo": {
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg",
+    "title": "Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg"
+  },
+  "loom": {
+    "author": "POHAN CHEN",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Treadle_looms,_Nishijin_Textile_Center,_Kyoto_-_Aug_14,_2005.jpg",
+    "title": "Treadle_looms,_Nishijin_Textile_Center,_Kyoto_-_Aug_14,_2005.jpg"
+  },
+  "yuzen-kosode-met": {
+    "author": "メトロポリタン美術館（画像提供）",
+    "license": "作品はPublic Domain、画像はCC0（Open Access）",
+    "licenseUrl": "https://www.metmuseum.org/hubs/open-access",
+    "url": "https://www.metmuseum.org/art/collection/search/916384",
+    "label": "竹と梅の小袖（18世紀後半、資料番号2025.326）"
+  },
+  "festival": {
+    "author": "江戸村のとくぞう",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gion_Matsuri_2017-5.jpg",
+    "title": "Gion_Matsuri_2017-5.jpg"
+  },
+  "capital-region": {
+    "author": "本教材用に作図",
+    "license": "山・平地・川の位置関係を示した模式図。縮尺や川筋は簡略化。",
+    "url": "https://maps.gsi.go.jp/#9/34.85/135.63/",
+    "label": "参考・国土地理院「地理院地図」"
+  },
+  "shijo-bridge": {
+    "author": "本教材用に作図",
+    "license": "位置関係を示す模式図。道路・方位の細部と縮尺は簡略化。",
+    "url": "https://maps.gsi.go.jp/#16/35.0035/135.7714/",
+    "label": "参考・国土地理院「地理院地図」"
+  },
+  "daigo-pagoda": {
+    "author": "Fg2",
+    "license": "パブリックドメイン（撮影者が公開）",
+    "url": "https://commons.wikimedia.org/wiki/File:DaigojiPagodaClearView.jpg",
+    "title": "DaigojiPagodaClearView.jpg"
+  },
+  "daigo-map": {
+    "author": "本教材用に作図",
+    "license": "位置関係を示す模式図",
+    "url": "https://www.daigoji.or.jp/grounds/garan/",
+    "label": "参考・醍醐寺「伽藍（下醍醐）境内図」"
+  },
+  "incline": {
+    "author": "京都市電気局（スキャン Maxima m）",
+    "license": "パブリックドメイン",
+    "url": "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Keage_Incline.jpg",
+    "title": "Lake Biwa Canal Keage Incline"
+  },
+  "stairs": {
+    "author": "Rei at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:KyotoStationAmphitheatre.jpg",
+    "title": "KyotoStationAmphitheatre.jpg",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "coin": {
+    "author": "AKS.9955",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:10_Yen_(Japan).jpg",
+    "title": "10 Yen (Japan).jpg"
+  },
+  "mikoshi-carrying": {
+    "author": "本教材用に作図",
+    "license": "神輿を肩で担ぐ仕組みを示す独自の模式図",
+    "url": "https://www.yasaka-jinja.or.jp/event/gion02/",
+    "label": "参考・八坂神社「祇園祭の行事」"
+  },
+  "shijo-walk": {
+    "author": "本教材用に作図",
+    "license": "位置関係を示す模式図",
+    "url": "https://maps.gsi.go.jp/#17/35.0035/135.7714/",
+    "label": "参考・地理院地図"
+  },
+  "ippodo": {
+    "author": "macglee from Tea shop Ippodo in Nakagyo, Kyoto",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Japanese_tea_established_shop_by_macglee_in_Kyoto.jpg",
+    "title": "Japanese tea established shop by macglee in Kyoto.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "station-atrium": {
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kyoto_Station_November_2016_-03.jpg",
+    "title": "Kyoto Station November 2016 -03.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hanafuda-motifs": {
+    "author": "本教材用に作図",
+    "license": "月ごとの草花などの目印を表す独自の模式図",
+    "url": "https://www.nintendo.com/jp/others/hanafuda_kabufuda/howtoplay/index.html",
+    "label": "参考・任天堂「花札の歴史・遊びかた」"
+  },
+  "heritage-shimogamo": {
+    "author": "Cun Cun",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shimogamo_Forest_(Tadasu_no_Mori).jpg",
+    "title": "Shimogamo Forest (Tadasu no Mori).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "heritage-toji": {
+    "author": "Arta_Shoots",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Five-storied_Pagoda_from_Lotus_Pond,_Toji,_Kyoto_-_May_21,_2014.jpg",
+    "title": "View of Five-storied Pagoda from Lotus Pond, Toji, Kyoto - May 21, 2014.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "heritage-enryaku": {
+    "author": "PlusMinus",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Enryakuji_yokawachudo.jpg",
+    "title": "Enryakuji yokawachudo.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "heritage-ninna": {
+    "author": "Bergmann",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%BE%A1%E5%AE%A4%E6%A1%9C%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E4%BB%81%E5%92%8C%E5%AF%BA%E4%BA%94%E9%87%8D%E5%A1%94.JPG",
+    "title": "御室桜に浮かぶ仁和寺五重塔.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "heritage-kozan": {
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Sekisuiin_Kozanji_Kyoto_Kyoto03s5s4592.jpg",
+    "title": "Sekisuiin Kozanji Kyoto Kyoto03s5s4592.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "daigokuden": {
+    "author": "本教材用に作図",
+    "license": "道路・公園・石碑の位置関係を簡略化した模式図",
+    "url": "https://www.kyoto-arc.or.jp/heiansannsaku/senmaru_sekihi.html",
+    "label": "参考・京都市埋蔵文化財研究所「千本丸太町周辺の石碑」"
+  },
+  "heritage-ujigami": {
+    "author": "Saigen Jiro",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ujigami-jinja,_honden.jpg",
+    "title": "Ujigami-jinja, honden.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "heritage-saiho": {
+    "author": "Bryan Ledgard",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Saihoji_Temple_moss_gardens,_Kyoto_(6289621641).jpg",
+    "title": "Saihoji Temple moss gardens, Kyoto (6289621641).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "nijo-tozamurai": {
+    "author": "二条城事務所（刊行）",
+    "license": "パブリックドメイン・写真部分を切り出し",
+    "url": "https://dl.ndl.go.jp/pid/1058850/1/37",
+    "label": "国立国会図書館デジタルコレクション『恩賜元離宮二条城』（1941年）「遠侍竹虎図」"
+  },
+  "heritage-kamigamo": {
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Kamo-wakeikazuchi-jinja12n4272.jpg",
+    "title": "Kamo-wakeikazuchi-jinja12n4272.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "heritage-hongan": {
+    "author": "そらみみ",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Amidado_and_Goeido_of_West_Honganji_Temple.JPG",
+    "title": "View of Amidado and Goeido of West Honganji Temple.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "imamiyajinja-shops": {
+    "author": "Hyppolyte de Saint-Rambert",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Imamiya-jinja_%28Kita-ku%2C_Kyoto%29_Ichiwa_et_Kazariya_hdsr_S5_0.jpg",
+    "title": "Imamiya-jinja (Kita-ku, Kyoto) Ichiwa et Kazariya hdsr S5 0.jpg"
+  },
+  "aburimochi-grill": {
+    "author": "R2d2ki",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aburi-2.jpg",
+    "title": "Aburi-2.jpg"
+  },
+  "aburimochi-plate": {
+    "author": "R2d2ki",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aburi-1.jpg",
+    "title": "Aburi-1.jpg"
+  },
+  "imamiyajinja-approach": {
+    "author": "本教材用に作図",
+    "license": "東門と二軒の店の位置関係を簡略化した模式図",
+    "url": "https://www.kyoto-su.ac.jp/about/koho/sagi/2022/04_01_sagi.html",
+    "label": "参考・京都産業大学「やすらい祭とあぶり餅」"
+  },
+  "temple-bell-cover": {
+    "author": "joka2000",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chion-in_bell_by_joka2000_in_Kyoto.jpg",
+    "title": "Chion-in bell by joka2000 in Kyoto.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "sakura-branch": {
+    "author": "本教材用に画像生成",
+    "license": "OpenAI画像生成による教材用の装飾。適用される出力の条件は利用規約を参照。",
+    "url": "https://openai.com/ja-JP/policies/terms-of-use/",
+    "label": "OpenAI 利用規約"
+  },
+  "nama-yatsuhashi-cover": {
+    "author": "Ocdp",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yatsuhashi_002.jpg",
+    "title": "Yatsuhashi 002.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "matcha-cover": {
+    "author": "rumpleteaser",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Matcha_%285026245674%29.jpg",
+    "title": "Matcha (5026245674).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "kyoto-pickles-cover": {
+    "author": "Gavin Anderson",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tsukemono_shop_by_Gavin_Anderson_in_Nishiki_Ichiba%2C_Kyoto.jpg",
+    "title": "Tsukemono shop by Gavin Anderson in Nishiki Ichiba, Kyoto.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "maiko-cover": {
+    "author": "Conveyor belt sushi",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Geisha%2C_maiko%2C_shikomi_in_Kyoto.jpg",
+    "title": "Geisha, maiko, shikomi in Kyoto.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}

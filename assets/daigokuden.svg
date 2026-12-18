@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 405">
+  <rect width="600" height="405" rx="14" fill="#ede8da"/>
+  <rect x="64" y="69" width="260" height="171" rx="8" fill="#d1e5c5" stroke="#77916f" stroke-width="3"/>
+  <path d="M356 0v405M0 273h600" fill="none" stroke="#fffdf6" stroke-width="49"/>
+  <path d="M482 46v335M389 133h211M70 321v84" fill="none" stroke="#fffdf6" stroke-width="12"/>
+  <path d="M356 0v405M0 273h600" fill="none" stroke="#ccba96" stroke-width="2" stroke-dasharray="6 7"/>
+  <path d="M550 64V36l-8 8m8-8 8 8" fill="none" stroke="#294b39" stroke-width="3"/>
+  <path d="M135 173v-25q0-10 10-10h16q10 0 10 10v25z" fill="#9c3d30" stroke="white" stroke-width="3"/>
+  <path d="M129 175h48" stroke="#9c3d30" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="Noto Sans CJK JP, sans-serif" font-weight="700" fill="#324936">
+    <text x="550" y="28" text-anchor="middle" font-size="23">北</text>
+    <text x="76" y="112" font-size="26">内野児童公園</text>
+    <text x="184" y="167" font-size="25" fill="#822e23">大極殿遺阯</text>
+    <text x="185" y="197" font-size="21" fill="#822e23">の石碑</text>
+    <text x="42" y="282" font-size="25">丸太町通</text>
+    <text x="398" y="100" font-size="25">千本通</text>
+    <circle cx="356" cy="273" r="8" fill="#4d644f" stroke="white" stroke-width="2"/>
+    <path d="M365 281l28 34h18" fill="none" stroke="#4d644f" stroke-width="2"/>
+    <text x="415" y="324" font-size="24">千本丸太町</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="花札の目印を表した図。桜、桜と幕、すすき、すすきと月の四枚。">
+  <defs>
+    <g id="blossom" fill="#da6775" stroke="#fff9ef" stroke-width="2">
+      <circle cx="0" cy="-12" r="10"/><circle cx="11.5" cy="-3.5" r="10"/>
+      <circle cx="7" cy="10" r="10"/><circle cx="-7" cy="10" r="10"/>
+      <circle cx="-11.5" cy="-3.5" r="10"/><circle cx="0" cy="0" r="5" fill="#ffde9e"/>
+    </g>
+    <g id="sakura">
+      <path d="M-52 68Q-5 36 13 4L49-43M-11 39L-26 1M13 4L-4-27" fill="none" stroke="#875745" stroke-width="6" stroke-linecap="round"/>
+      <use href="#blossom" x="49" y="-43"/><use href="#blossom" x="-5" y="-28"/>
+      <use href="#blossom" x="-28" y="0"/><use href="#blossom" x="20" y="-5"/>
+    </g>
+    <g id="grass" fill="none" stroke-linecap="round">
+      <path d="M-6 92Q-28 15-49-25M0 92Q-15 4 2-54M9 92Q22 10 43-34M18 92Q40 45 58 18" stroke="#778458" stroke-width="4"/>
+      <path d="M-49-25L-62-47M2-54L4-80M43-34L56-55M58 18L72 4" stroke="#bb8541" stroke-width="9"/>
+    </g>
+  </defs>
+  <rect width="960" height="540" fill="#eee6d4"/>
+  <g fill="#fffcf5" stroke="#786448" stroke-width="3">
+    <rect x="87" y="96" width="176" height="310" rx="14"/><rect x="290" y="96" width="176" height="310" rx="14"/>
+    <rect x="494" y="96" width="176" height="310" rx="14"/><rect x="697" y="96" width="176" height="310" rx="14"/>
+  </g>
+  <use href="#sakura" x="175" y="226"/>
+  <path d="M305 167H451V273Q421 254 405 273Q377 250 353 273Q329 253 305 273Z" fill="#a95664"/>
+  <path d="M333 172V261M364 172V260M392 172V260M423 172V261" stroke="#e89591" stroke-width="4"/>
+  <use href="#sakura" x="378" y="236"/>
+  <use href="#grass" x="577" y="244"/>
+  <circle cx="788" cy="174" r="41" fill="#f6ce82" stroke="#bd934d" stroke-width="2"/>
+  <use href="#grass" x="783" y="253"/>
+  <g font-family="Noto Sans CJK JP, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#244a38">
+    <text x="175" y="378">桜</text><text x="378" y="378">桜と幕</text>
+    <text x="582" y="378">すすき</text><text x="785" y="378">すすきと月</text>
+  </g>
+</svg>

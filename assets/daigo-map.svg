@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350">
+  <rect width="560" height="350" rx="16" fill="#f2efe3"/>
+  <path d="M110 293V115Q110 61 165 61H450V293Z" fill="#dce5d2"/>
+  <path d="M281 286V124M281 167H410V130" fill="none" stroke="#fffdf5" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="sans-serif" font-size="25" text-anchor="middle">
+    <rect x="230" y="247" width="102" height="13" rx="5" fill="#536450"/>
+    <text x="281" y="311" fill="#253d33">西大門（仁王門）</text>
+    <rect x="142" y="107" width="82" height="43" rx="5" fill="#a6b6a0"/>
+    <text x="183" y="92" fill="#253d33">金堂</text>
+    <circle cx="410" cy="124" r="13" fill="#a13024" stroke="#fff" stroke-width="3"/>
+    <text x="410" y="93" fill="#86291f" font-weight="bold">五重塔</text>
+    <text x="160" y="221" fill="#253d33" font-size="21">下醍醐</text>
+  </g>
+</svg>

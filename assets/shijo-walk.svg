@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300">
+  <rect width="560" height="300" rx="12" fill="#f2eedf"/>
+  <path d="M210 0h140v300H210z" fill="#b2d5e1"/>
+  <path d="M60 211H500" stroke="#a79a79" stroke-width="37"/>
+  <path d="M105 93V211H455V93" stroke="#277255" fill="none" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M105 93H455" stroke="#a6402d" fill="none" stroke-width="5" stroke-dasharray="10 8"/>
+  <g fill="#263a2c">
+    <circle cx="105" cy="93" r="9"/><circle cx="455" cy="93" r="9"/>
+    <g font-family="sans-serif" font-size="23" text-anchor="middle">
+      <text x="105" y="67">出発</text><text x="455" y="67">待ち合わせ</text>
+      <text x="280" y="63">鴨川</text><text x="280" y="255">四条大橋</text>
+    </g>
+  </g>
+</svg>

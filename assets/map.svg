@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 570">
+  <rect width="870" height="570" fill="#efede0"/>
+  <path d="M0 0H870V180L805 145L755 180L695 126L625 82L553 116L480 76L411 110L348 64L273 122L197 96L147 164L77 118L0 171Z" fill="#bccea9"/>
+  <path d="M0 118L77 118L147 164L117 239L153 277L105 356L78 459L0 497Z M870 125L805 145L755 180L773 235L740 314L784 362L760 435L819 510L870 534Z" fill="#bccea9"/>
+  <path d="M208 87Q154 151 173 230T184 326Q172 387 229 434T375 537M647 72Q625 130 630 181T635 260Q650 317 615 385T543 473Q484 509 375 537L350 570" fill="none" stroke="#438199" stroke-width="8"/>
+  <rect x="269" y="172" width="282" height="297" fill="#f7f1d7" stroke="#735a3b" stroke-width="3"/>
+  <path d="M316 172V469M363 172V469M457 172V469M504 172V469M269 222H551M269 271H551M269 320H551M269 369H551M269 419H551" fill="none" stroke="#aa9874" stroke-width="2"/>
+  <rect x="378" y="172" width="64" height="74" fill="#d6aa7d" stroke="#735a3b" stroke-width="2"/>
+  <path d="M410 247V469" stroke="#a63e31" stroke-width="9"/>
+  <circle cx="700" cy="350" r="7" fill="#a63e31"/>
+  <path d="M330 101V55M330 55L320 70M330 55L340 70" stroke="#244638" stroke-width="3" fill="none"/>
+  <g font-family="Noto Sans CJK JP, sans-serif" font-weight="bold" fill="#244638" font-size="23">
+    <text x="319" y="45">北</text><text x="35" y="61">平安京と周辺の地形</text><text x="452" y="59">北の山地</text>
+    <text x="25" y="234">西の山地</text><text x="777" y="242">東山</text>
+    <text x="292" y="306">右京</text><text x="464" y="306">左京</text>
+    <text x="453" y="205">大内裏</text><text x="375" y="505" fill="#8f392d">朱雀大路</text>
+    <text x="196" y="306" fill="#2c657d">桂川</text><text x="652" y="257" fill="#2c657d">鴨川</text>
+    <text x="652" y="388">八坂の塔</text><text x="94" y="536" fill="#2c657d">淀川・大阪湾方面</text>
+    <text x="643" y="535" font-size="18">位置関係を示す模式図</text>
+  </g>
+</svg>

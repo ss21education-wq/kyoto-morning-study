@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="神輿の台につながる長い棒を、二人が肩で担ぐ仕組みの図。">
+  <rect width="960" height="540" fill="#f4eddf"/>
+  <path d="M92 452H868" stroke="#d7c8ac" stroke-width="3"/>
+  <g fill="#315647" stroke="#315647" stroke-width="10" stroke-linecap="round">
+    <circle cx="264" cy="284" r="25" stroke="none"/><path d="M239 325Q263 312 289 325L297 382H232Z" stroke="none"/>
+    <path d="M247 377L234 439M279 377L296 439M240 334L218 352M287 335L306 319" fill="none"/>
+    <circle cx="688" cy="284" r="25" stroke="none"/><path d="M663 325Q687 312 713 325L721 382H656Z" stroke="none"/>
+    <path d="M671 377L658 439M703 377L720 439M664 334L642 352M711 335L730 319" fill="none"/>
+  </g>
+  <rect x="370" y="264" width="220" height="43" rx="5" fill="#6b4a2b"/>
+  <path d="M351 168Q434 151 480 105Q526 151 609 168L573 192H387Z" fill="#34514a" stroke="#203f34" stroke-width="4"/>
+  <path d="M394 194H566V264H394Z" fill="#c89b5d" stroke="#6b4a2b" stroke-width="4"/>
+  <path d="M432 264V218H528V264" fill="#8d633c" stroke="#6b4a2b" stroke-width="4"/>
+  <path d="M166 318H782" stroke="#aa452c" stroke-width="16" stroke-linecap="round"/>
+  <path d="M779 250H842V299L788 316" fill="none" stroke="#87402b" stroke-width="3"/>
+  <text x="852" y="240" text-anchor="end" fill="#763d2d" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold" font-size="29">担ぎ棒</text>
+</svg>
