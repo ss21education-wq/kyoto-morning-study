@@ -5,7 +5,8 @@ import { themes } from './content/themes.js';
 import { lessonMaterials, columnMaterials } from './content/reading-materials.js';
 import { renderWorldHeritage } from './world-heritage.js';
 import { createReadingPager } from './reading-pager.js';
-import { playPaperTurn } from './paper-turn.js';
+import { playPaperTurn } from './paper-turn.js?v=2';
+import { placeGuides } from './content/place-guides.js';
 
 const root = document.querySelector('main');
 const params = new URLSearchParams(location.search);
@@ -780,7 +781,7 @@ function mountBook(item, kind, chapters, {sources, questions, activities = [], k
 
   chapterButtons.forEach((button, index) => button.addEventListener('click', () => {
     returnFromHint = null;
-    showChapter(index);
+    showChapter(index, true, null, Math.sign(index - current));
   }));
   find('#hint-return').addEventListener('click', () => {
     const goBack = returnFromHint;
@@ -927,6 +928,11 @@ function mountBook(item, kind, chapters, {sources, questions, activities = [], k
   if (isLesson && params.get('view') === 'quiz') openQuiz(false);
 }
 
+function placeChapter(id, keywords) {
+  const [title, ...text] = placeGuides[id];
+  return {title, html: paragraphs(text, keywords)};
+}
+
 async function renderLesson(id) {
   const item = lessons.find(lesson => lesson.id === id);
   if (!item?.format) return renderMissing();
@@ -983,6 +989,7 @@ async function renderLesson(id) {
       chapters.push({title,image,html:paragraphs([text], data.keywords)});
     });
   }
+  chapters.push(placeChapter(id, data.keywords));
   const related = (data.relatedColumns || []).map(id => columns.find(column => column.id === id));
   const relatedLinks = related.length ? `<div class="column-photo-links">${related.map(column =>
     `<a class="text-link" href="?column=${column.id}">関連コラム「${esc(column.title)}」</a>`).join('')}</div>` : '';
@@ -1037,7 +1044,8 @@ async function renderColumn(id) {
 
   const chapters = [
     {title:'はじめに',image:item.image,html:paragraphs([entry.intro], entry.keywords) + materialMarkup(columnMaterials[item.id]) + `<div class="column-photo-links">${links}${lessonLink}</div>`},
-    ...entry.sections.map(([title, ...text]) => ({title,image:item.image,html:paragraphs(text, entry.keywords)}))
+    ...entry.sections.map(([title, ...text]) => ({title,image:item.image,html:paragraphs(text, entry.keywords)})),
+    placeChapter(id, entry.keywords)
   ];
   mountBook(item, 'column', chapters, {sources:entry.sources});
 }

@@ -720,7 +720,7 @@ body.tablet-reading {
 }
 
 .tablet-reading .page-leaf-front {
-  clip-path: url(#reading-paper-clip);
+  will-change: clip-path;
   box-shadow: none;
 }
 
